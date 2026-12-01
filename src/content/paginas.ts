@@ -291,3 +291,78 @@ export const nichos = {
     },
   },
 };
+
+// /desenvolvimento-de-aplicativos/ — mapa aprovado em 02/12/2026 (conteudo/paginas/aplicativos/ganchos.json).
+// Os apps da AW3S instalam direto no celular pelo navegador (PWA): nenhum está nas lojas, não prometer Google Play/App Store.
+export const aplicativos = {
+  seo: {
+    title: "Desenvolvimento de aplicativos sob medida para empresas",
+    description:
+      "A AW3S cria aplicativos sob medida para empresas: agenda, equipe, clientes, IA e painel do dono, instalados direto no celular, sem loja. Veja apps no ar como Manias de Mulher, QChef, Dieta Fácil e Atende+.",
+  },
+  hero: {
+    kicker: "Aplicativos sob medida",
+    titulo: "Desenvolvimento de aplicativos sob medida para a sua empresa",
+    texto: "Agenda, equipe, clientes e números do negócio num só lugar, no celular de quem precisa. Se a sua empresa ainda roda no caderno e no WhatsApp, ela cabe num aplicativo.",
+    cta: "Fale com um especialista",
+    whats: whats("Olá! Vim pelo site da AW3S e tenho uma ideia de aplicativo para a minha empresa."),
+    whatsTexto: "Chamar no WhatsApp",
+  },
+  problema: {
+    kicker: "O problema",
+    titulo: "Cada informação perdida custa caro",
+    texto: "Um cliente esquecido, um horário em dobro ou um valor cobrado errado. Os três sinais mais comuns:",
+    itens: [
+      { titulo: "Caderno e planilha", texto: "Cada um anota de um jeito, ninguém acha nada e a informação some quando mais precisa." },
+      { titulo: "Grupo de WhatsApp", texto: "Avisos, fotos, agenda e cobranças misturados na mesma conversa, perdidos no meio das mensagens." },
+      { titulo: "Dono sem visão", texto: "Quanto vendeu, quem atendeu, o que falta fazer: tudo depende de perguntar para alguém." },
+    ],
+  },
+  portfolio: {
+    kicker: "Portfólio",
+    titulo: "Aplicativos que a AW3S colocou no ar",
+    texto: "Cada um resolvendo um problema real, do salão de beleza à cozinha de casa.",
+    itens: [
+      { img: "manias-gestao", nome: "Manias de Mulher", tipo: "Gestão de centro estético", texto: "Agenda por colaboradora, clientes, tabela de valores com aprovação da dona, mural de avisos, fotos dos atendimentos e desempenho da equipe." },
+      { img: "qchef", nome: "QChef", tipo: "Receitas com inteligência artificial", texto: "A pessoa diz o que tem na geladeira e a IA monta a receita, com passo a passo, cronômetro e foto." },
+      { img: "dieta-facil", nome: "Dieta Fácil", tipo: "Rotina alimentar no celular", texto: "Cardápio do dia, metas de proteína e água, desafios diários e receitas rápidas, com progresso acompanhado." },
+      { img: "atende", nome: "Atende+", tipo: "Atendimento com IA no WhatsApp + CRM", texto: "A IA atende o WhatsApp da empresa 24 horas, marca na agenda e organiza cada contato num CRM automático.", link: "/atendimento-whatsapp-ia/" },
+    ],
+  },
+  entrega: {
+    kicker: "O que entregamos",
+    titulo: "Seu app no celular da equipe e dos clientes, sem complicação",
+    itens: [
+      { titulo: "Instala direto no celular", texto: "Pelo navegador, no iPhone e no Android, com ícone na tela inicial. Sem depender de loja de aplicativos." },
+      { titulo: "Login e níveis de acesso", texto: "Cada pessoa vê o que precisa: a dona vê tudo, a equipe vê o seu dia." },
+      { titulo: "Dados na nuvem", texto: "Tudo salvo e sincronizado, em qualquer aparelho, sem perder nada se o celular quebrar." },
+      { titulo: "IA quando faz sentido", texto: "Receitas, respostas, resumos e sugestões automáticas onde elas economizam tempo de verdade." },
+    ],
+  },
+  processo: {
+    kicker: "Como trabalhamos",
+    titulo: "Você aprova cada tela antes de uma linha de código",
+    texto: "Se a sua empresa ainda roda no caderno e no WhatsApp, ela cabe num aplicativo. E você vê como ele fica antes de começar.",
+    itens: [
+      { titulo: "Diagnóstico", texto: "Entendemos a rotina da empresa, quem vai usar o app e o que precisa resolver primeiro." },
+      { titulo: "Protótipo para aprovar", texto: "Desenhamos as telas, como nas pranchas do Manias de Mulher, e ajustamos com você." },
+      { titulo: "Desenvolvimento", texto: "Programamos o app com login, banco de dados e as integrações combinadas." },
+      { titulo: "Publicação e suporte", texto: "Colocamos no ar, ensinamos a equipe a instalar e acompanhamos o começo." },
+    ],
+  },
+  faq: {
+    kicker: "Perguntas frequentes",
+    titulo: "O que perguntam antes de criar um aplicativo",
+    itens: [
+      { p: "Precisa estar na Google Play ou na App Store?", r: "Não. Os aplicativos da AW3S instalam direto no celular, pelo navegador, e ficam com ícone na tela inicial como qualquer app. Sem taxa de loja e sem esperar aprovação." },
+      { p: "Funciona no iPhone e no Android?", r: "Sim. O mesmo aplicativo funciona nos dois, e também no computador." },
+      { p: "Dá para ter inteligência artificial e WhatsApp no app?", r: "Sim. Já fazemos isso no QChef, que monta receitas com IA, e no Atende+, que atende o WhatsApp. O diagnóstico mostra onde faz sentido no seu caso." },
+      { p: "Quanto tempo leva para ficar pronto?", r: "Depende do tamanho do app. O prazo é combinado no diagnóstico, e você acompanha cada etapa, começando pelo protótipo das telas." },
+      { p: "Quanto custa um aplicativo?", r: "Cada app é sob medida. O valor é apresentado na conversa com um especialista, depois de entendermos o que a sua empresa precisa." },
+    ],
+  },
+  final: {
+    titulo: "Se a sua empresa ainda roda no caderno e no WhatsApp, ela cabe num aplicativo",
+    texto: "Conte a sua ideia para um especialista e veja como o seu aplicativo pode ficar.",
+  },
+};

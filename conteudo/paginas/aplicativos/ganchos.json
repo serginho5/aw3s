@@ -1,0 +1,18 @@
+{
+  "peca": "Página aw3s.com.br/desenvolvimento-de-aplicativos/ — busca-alvo: desenvolvimento de aplicativos para empresas / aplicativo sob medida",
+  "formato": "anuncio",
+  "marca": "AW3S",
+  "publico": "dono(a) de empresa que organiza a operação em caderno, planilha e grupo de WhatsApp, ou que tem uma ideia de app para vender",
+  "dor": "a operação depende de caderno, planilha e grupo de WhatsApp: informação se perde, a equipe pergunta tudo para o dono e ele não enxerga o negócio",
+  "frase_mae": "Se a sua empresa ainda roda no caderno e no WhatsApp, ela cabe num aplicativo.",
+  "cta": { "texto": "Conte a sua ideia para um especialista e veja como o seu aplicativo pode ficar", "entrega": "formulário de contato do site e WhatsApp da AW3S", "pronto": true },
+  "mapa": [
+    { "bloco": "hero", "gancho": "espelho da dor", "tela": "H1 'Desenvolvimento de aplicativos sob medida para a sua empresa' + 3 celulares com telas do Manias de Mulher (agenda, novo agendamento, atendimento)", "frase": "Se a sua empresa ainda roda no caderno e no WhatsApp, ela cabe num aplicativo.", "abre": "portfolio" },
+    { "bloco": "problema", "gancho": "aversão à perda", "tela": "3 cartões: caderno e planilha (informação se perde) · grupo de WhatsApp (tudo misturado) · dono sem visão (não sabe quanto vendeu, quem atendeu, o que falta)", "frase": "Cada informação perdida é um cliente esquecido, um horário em dobro ou um valor cobrado errado." },
+    { "bloco": "portfólio", "gancho": "demonstração", "tela": "4 apps reais: Manias de Mulher (gestão do centro estético: agenda por colaboradora, clientes, tabela de valores com aprovação, fotos, desempenho) · QChef (receitas com IA a partir do que tem na geladeira) · Dieta Fácil (plano alimentar no celular) · Atende+ (atendimento com IA no WhatsApp + CRM)", "frase": "Aplicativos que a AW3S criou e que estão no ar, cada um resolvendo um problema real.", "fecha": "portfolio" },
+    { "bloco": "o que entregamos", "gancho": "esforço zero", "tela": "instala no celular direto do navegador (iPhone e Android) · login e níveis de acesso (dono, equipe) · dados na nuvem · IA quando faz sentido · painel para o dono acompanhar", "frase": "Seu app funcionando no celular da equipe e dos clientes, sem complicação." },
+    { "bloco": "processo", "gancho": "contraste", "tela": "Diagnóstico → Protótipo para aprovar (telas desenhadas antes de programar, como as pranchas do Manias de Mulher) → Desenvolvimento → Publicação e suporte", "frase": "Você vê e aprova cada tela antes de uma linha de código ser escrita. Se a sua empresa ainda roda no caderno e no WhatsApp, ela cabe num aplicativo." },
+    { "bloco": "perguntas frequentes", "gancho": "curiosidade", "tela": "precisa estar na loja de apps? (não: instala direto do navegador) · funciona no iPhone e no Android? · dá para ter IA e WhatsApp integrados? · quanto tempo leva? (combinado no diagnóstico) · quanto custa? (sob medida, apresentado na conversa)", "frase": "O que perguntam antes de criar um aplicativo." },
+    { "bloco": "fechamento", "gancho": "recompensa imediata", "tela": "botão 'Fale com um especialista' + WhatsApp + frase-mãe", "frase": "Conte a sua ideia e veja como o seu aplicativo pode ficar. Se a sua empresa ainda roda no caderno e no WhatsApp, ela cabe num aplicativo." }
+  ]
+}

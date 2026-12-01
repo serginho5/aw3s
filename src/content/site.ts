@@ -27,6 +27,7 @@ export const footerServices = [
   { label: "Atende+ para clínicas odontológicas", href: "/atendimento-whatsapp-ia/clinicas-odontologicas/" },
   { label: "Criação de sites", href: "/criacao-de-sites/" },
   { label: "SEO e presença no Google", href: "/seo/" },
+  { label: "Aplicativos sob medida", href: "/desenvolvimento-de-aplicativos/" },
 ];
 
 export const contactChannels = ["Email", "WhatsApp", "Telefone"] as const;

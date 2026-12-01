@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE_URL}/atendimento-whatsapp-ia/clinicas-odontologicas/`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${SITE_URL}/criacao-de-sites/`, changeFrequency: "monthly", priority: 0.9 },
     { url: `${SITE_URL}/seo/`, changeFrequency: "monthly", priority: 0.9 },
+    { url: `${SITE_URL}/desenvolvimento-de-aplicativos/`, changeFrequency: "monthly", priority: 0.9 },
     { url: `${SITE_URL}/quem-somos/`, changeFrequency: "monthly", priority: 0.8 },
   ];
 }
