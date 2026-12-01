@@ -4,6 +4,7 @@ import ContactProvider from "@/components/contact/ContactProvider";
 import FloatingActions from "@/components/contact/FloatingActions";
 import Footer from "@/components/layout/Footer";
 import Header from "@/components/layout/Header";
+import JsonLd from "@/components/seo/JsonLd";
 import "./globals.css";
 
 const montserrat = Montserrat({ subsets: ["latin"], weight: ["200", "300", "400", "500", "600", "700"], variable: "--nf-montserrat" });
@@ -42,6 +43,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       className={`${montserrat.variable} ${varela.variable} ${poppins.variable} ${roboto.variable} ${nunito.variable}`}
     >
       <body>
+        <JsonLd />
         <ContactProvider>
           <Header />
           <main>{children}</main>
