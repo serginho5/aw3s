@@ -1,0 +1,59 @@
+{
+  "peca": "Página aw3s.com.br/atendimento-whatsapp-ia/clinicas-odontologicas/ — busca-alvo: atendimento WhatsApp com IA para clínica odontológica / dentista",
+  "formato": "anuncio",
+  "marca": "AW3S / Atende+",
+  "publico": "dentista dono(a) de consultório ou clínica odontológica com recepção sobrecarregada ou sem recepção",
+  "dor": "paciente com dor ou querendo avaliação chama à noite ou durante o atendimento; ninguém responde e ele procura outro dentista",
+  "frase_mae": "Paciente que não é respondido procura outro dentista.",
+  "cta": {
+    "texto": "Converse com a Sofia agora e veja como ela atenderia os seus pacientes",
+    "entrega": "link do WhatsApp da AW3S com mensagem pronta citando clínica odontológica",
+    "pronto": true
+  },
+  "mapa": [
+    {
+      "bloco": "hero",
+      "gancho": "espelho da dor",
+      "tela": "H1 'Atendimento no WhatsApp com IA para clínicas odontológicas' + conversa às 21h: 'Estou com dor de dente, tem horário amanhã?' respondida na hora",
+      "frase": "O paciente chama quando sente dor, não quando a recepção está livre.",
+      "abre": "como-responde"
+    },
+    {
+      "bloco": "dor do nicho",
+      "gancho": "aversão à perda",
+      "tela": "dentista com as mãos ocupadas, recepção no telefone, WhatsApp acumulando pedidos de avaliação",
+      "frase": "Paciente que não é respondido procura outro dentista. E quem marca a avaliação com o concorrente dificilmente volta."
+    },
+    {
+      "bloco": "como a IA responde",
+      "gancho": "demonstração",
+      "tela": "exemplos ilustrativos: oferece horário de avaliação, explica como é a primeira consulta, informa endereço e formas de pagamento que você cadastrou, marca na agenda",
+      "frase": "Ela acolhe o paciente, tira as dúvidas que você autorizou e marca a avaliação na sua agenda.",
+      "fecha": "como-responde"
+    },
+    {
+      "bloco": "limites claros",
+      "gancho": "humanização",
+      "tela": "a IA não faz diagnóstico nem orientação clínica: dor forte ou dúvida clínica vão para a equipe com resumo",
+      "frase": "Diagnóstico é com você. A IA cuida de não deixar o paciente sem resposta."
+    },
+    {
+      "bloco": "implantação",
+      "gancho": "esforço zero",
+      "tela": "a AW3S cadastra tratamentos, regras de agenda e o jeito de falar da clínica",
+      "frase": "Você não precisa configurar nada: a AW3S monta tudo com você."
+    },
+    {
+      "bloco": "perguntas frequentes",
+      "gancho": "curiosidade",
+      "tela": "ela dá diagnóstico? (não) · e urgência? (passa para a equipe) · funciona com a minha agenda? (Google Agenda, plano Pro) · quanto custa?",
+      "frase": "As dúvidas de quem tem clínica odontológica."
+    },
+    {
+      "bloco": "fechamento",
+      "gancho": "recompensa imediata",
+      "tela": "botão do WhatsApp + link para a página geral do Atende+",
+      "frase": "Converse com a Sofia agora. Paciente que não é respondido procura outro dentista."
+    }
+  ]
+}

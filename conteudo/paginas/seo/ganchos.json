@@ -1,0 +1,60 @@
+{
+  "peca": "Página aw3s.com.br/seo/ — busca-alvo: SEO para empresas / aparecer no Google e na resposta da IA do Google",
+  "formato": "anuncio",
+  "marca": "AW3S",
+  "publico": "dono(a) de negócio local de serviço que quer ser encontrado no Google quando o cliente procura o que ele vende",
+  "dor": "o cliente pesquisa 'clínica perto de mim', a IA do Google responde no topo citando o concorrente e quase ninguém desce até os links",
+  "frase_mae": "Quem não aparece quando o cliente procura, não existe para ele.",
+  "cta": {
+    "texto": "Peça um diagnóstico de como a sua empresa aparece no Google hoje",
+    "entrega": "formulário de contato do site e WhatsApp da AW3S",
+    "pronto": true
+  },
+  "mapa": [
+    {
+      "bloco": "hero",
+      "gancho": "novidade",
+      "tela": "H1 'SEO para a sua empresa aparecer no Google e na resposta da IA' + busca 'clínica de estética perto de mim' com a caixa 'Visão geral criada por IA' no topo",
+      "frase": "O Google mudou: uma IA escreve a resposta no topo da página. Quase ninguém desce até os links.",
+      "abre": "como-entrar"
+    },
+    {
+      "bloco": "problema",
+      "gancho": "aversão à perda",
+      "tela": "a resposta da IA citando 3 concorrentes; a sua empresa fora",
+      "frase": "Se a resposta que aparece é do seu concorrente, você perdeu o cliente antes de ele saber que você existe. Quem não aparece quando o cliente procura, não existe para ele."
+    },
+    {
+      "bloco": "o que fazemos",
+      "gancho": "demonstração",
+      "tela": "4 frentes: site rápido e técnico · conteúdo que responde o que o cliente pergunta · Perfil da Empresa no Google bem cuidado · dados estruturados que o Google e a IA entendem",
+      "frase": "Fazemos o Google e a IA entenderem o que a sua empresa faz, onde atende e por que é uma boa escolha.",
+      "fecha": "como-entrar"
+    },
+    {
+      "bloco": "diagnóstico",
+      "gancho": "número específico",
+      "tela": "o diagnóstico real da própria AW3S (01/12/2026): nota técnica 95 a 100 no PageSpeed, mas só 2 páginas no Google e fora das buscas do próprio serviço; o que corrigimos",
+      "frase": "Começamos com um diagnóstico: o que o Google enxerga hoje e o que falta para você disputar as buscas certas.",
+      "verdadeiro": true
+    },
+    {
+      "bloco": "honestidade",
+      "gancho": "contraste",
+      "tela": "lado a lado: o que fazemos (trabalho contínuo, páginas certas, relatório) × o que ninguém pode prometer (1º lugar garantido)",
+      "frase": "Ninguém pode garantir a 1ª posição no Google. O que dá para garantir é fazer o trabalho certo, do jeito que o Google pede."
+    },
+    {
+      "bloco": "perguntas frequentes",
+      "gancho": "curiosidade",
+      "tela": "quanto tempo para ver resultado? (meses, não dias) · preciso de site novo? (nem sempre; o diagnóstico diz) · o que é a resposta da IA do Google? · vocês cuidam do Perfil da Empresa no Google? · quanto custa?",
+      "frase": "O que perguntam antes de investir em SEO."
+    },
+    {
+      "bloco": "fechamento",
+      "gancho": "recompensa imediata",
+      "tela": "botão 'Peça o diagnóstico' + frase-mãe",
+      "frase": "Peça o diagnóstico e veja como a sua empresa aparece hoje. Quem não aparece quando o cliente procura, não existe para ele."
+    }
+  ]
+}

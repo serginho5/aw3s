@@ -1,0 +1,59 @@
+{
+  "peca": "Página aw3s.com.br/atendimento-whatsapp-ia/clinicas-de-estetica/ — busca-alvo: atendimento WhatsApp com IA para clínica de estética",
+  "formato": "anuncio",
+  "marca": "AW3S / Atende+",
+  "publico": "dona de clínica de estética que atende o WhatsApp entre um procedimento e outro",
+  "dor": "a cliente pergunta valor de limpeza de pele, depilação a laser ou harmonização enquanto a dona está com outra cliente na maca; ninguém responde e ela marca em outra clínica",
+  "frase_mae": "Enquanto você atende na maca, o seu WhatsApp continua atendendo.",
+  "cta": {
+    "texto": "Converse com a Sofia agora e veja como ela atenderia as suas clientes",
+    "entrega": "link do WhatsApp da AW3S com mensagem pronta citando clínica de estética",
+    "pronto": true
+  },
+  "mapa": [
+    {
+      "bloco": "hero",
+      "gancho": "pergunta",
+      "tela": "H1 'Atendimento no WhatsApp com IA para clínicas de estética' + conversa: 'Quanto fica a limpeza de pele? Tem horário sábado?' respondida na hora",
+      "frase": "Quantas clientes perguntaram o valor e sumiram porque você estava com alguém na maca?",
+      "abre": "como-responde"
+    },
+    {
+      "bloco": "dor do nicho",
+      "gancho": "espelho da dor",
+      "tela": "o dia da clínica: procedimento, celular vibrando, mensagens acumulando",
+      "frase": "Você não pode largar a cliente na maca para responder o WhatsApp. E a cliente nova não espera. Enquanto você atende na maca, o seu WhatsApp continua atendendo."
+    },
+    {
+      "bloco": "como a IA responde",
+      "gancho": "demonstração",
+      "tela": "exemplos ilustrativos: valores e duração dos procedimentos que você cadastrou, cuidados pré e pós que você passou, horários livres, avaliação",
+      "frase": "Ela responde sobre os seus procedimentos, com as informações que você passou, e marca na sua agenda.",
+      "fecha": "como-responde"
+    },
+    {
+      "bloco": "cuidado com a cliente",
+      "gancho": "humanização",
+      "tela": "o que vai para você: dúvida delicada, reclamação, pedido fora do padrão; a IA passa com resumo",
+      "frase": "O que precisa do seu olhar, a IA passa para você. O resto, ela resolve."
+    },
+    {
+      "bloco": "implantação",
+      "gancho": "esforço zero",
+      "tela": "a AW3S cadastra seus procedimentos, valores e regras de agenda",
+      "frase": "Você não precisa configurar nada: a AW3S monta tudo com você."
+    },
+    {
+      "bloco": "perguntas frequentes",
+      "gancho": "curiosidade",
+      "tela": "ela fala de valores? (só os que você autorizar) · e se a cliente perguntar algo técnico de saúde? (passa para você) · funciona com a minha agenda? (Google Agenda, plano Pro) · quanto custa?",
+      "frase": "As dúvidas de quem tem clínica de estética."
+    },
+    {
+      "bloco": "fechamento",
+      "gancho": "recompensa imediata",
+      "tela": "botão do WhatsApp + link para a página geral do Atende+",
+      "frase": "Converse com a Sofia agora. Enquanto você atende na maca, o seu WhatsApp continua atendendo."
+    }
+  ]
+}

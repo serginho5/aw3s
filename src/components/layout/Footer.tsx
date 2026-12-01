@@ -45,10 +45,10 @@ export default function Footer() {
           <Title>Serviços</Title>
           <ul className="space-y-2.5 text-[13px] font-semibold">
             {footerServices.map((s) => (
-              <li key={s}>
-                <Link href="/#servicos" className="group inline-flex items-center gap-2 transition hover:text-coral">
+              <li key={s.href}>
+                <Link href={s.href} className="group inline-flex items-center gap-2 transition hover:text-coral">
                   <ChevronRight className="size-3.5 transition-transform group-hover:translate-x-1" />
-                  {s}
+                  {s.label}
                 </Link>
               </li>
             ))}

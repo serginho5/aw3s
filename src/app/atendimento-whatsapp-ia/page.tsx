@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { ArrowRight, Bot, CalendarCheck, Check, Clock, Hand, LayoutDashboard, MessageCircle, MessagesSquare, Settings2, Sparkles, Users, X } from "lucide-react";
 import { atende, atendeWhatsapp } from "@/content/atende";
 import ContactButton from "@/components/contact/ContactButton";
@@ -255,9 +256,14 @@ export default function AtendimentoWhatsappIaPage() {
             <div className="mt-12 rounded-xl bg-surface p-8">
               <h3 className="mb-4 font-display text-2xl text-navy">{recursos.paraQuem.title}</h3>
               <ul className="flex flex-wrap gap-3">
-                {recursos.paraQuem.itens.map((p) => (
-                  <li key={p} className="rounded-full bg-white px-4 py-2 text-sm font-medium text-ink shadow-sm">{p}</li>
-                ))}
+                {recursos.paraQuem.itens.map((p) => {
+                  const href = { "Clínicas de estética": "/atendimento-whatsapp-ia/clinicas-de-estetica/", "Clínicas odontológicas": "/atendimento-whatsapp-ia/clinicas-odontologicas/" }[p];
+                  return (
+                    <li key={p} className="rounded-full bg-white px-4 py-2 text-sm font-medium text-ink shadow-sm">
+                      {href ? <Link href={href} className="text-brand-deep underline-offset-4 hover:underline">{p} →</Link> : p}
+                    </li>
+                  );
+                })}
               </ul>
             </div>
           </Reveal>

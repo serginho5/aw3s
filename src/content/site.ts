@@ -21,7 +21,13 @@ export const nav = [
   { label: "Metodologia", href: "/#metodologia", section: "metodologia" },
 ] as const;
 
-export const footerServices = ["Atendimento no WhatsApp com IA (Atende+)", "Criação de sites", "SEO e conteúdo", "Estratégia digital", "Automação de marketing"];
+export const footerServices = [
+  { label: "Atendimento no WhatsApp com IA (Atende+)", href: "/atendimento-whatsapp-ia/" },
+  { label: "Atende+ para clínicas de estética", href: "/atendimento-whatsapp-ia/clinicas-de-estetica/" },
+  { label: "Atende+ para clínicas odontológicas", href: "/atendimento-whatsapp-ia/clinicas-odontologicas/" },
+  { label: "Criação de sites", href: "/criacao-de-sites/" },
+  { label: "SEO e presença no Google", href: "/seo/" },
+];
 
 export const contactChannels = ["Email", "WhatsApp", "Telefone"] as const;
 

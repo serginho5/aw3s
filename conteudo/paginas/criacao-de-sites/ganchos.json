@@ -1,0 +1,65 @@
+{
+  "peca": "Página aw3s.com.br/criacao-de-sites/ — busca-alvo: criação de sites profissionais para empresas (todos os segmentos)",
+  "formato": "anuncio",
+  "marca": "AW3S",
+  "publico": "dono(a) de empresa de qualquer segmento (comércio, serviços, indústria, profissionais liberais, restaurantes, construção, saúde) sem site ou com site velho",
+  "dor": "o cliente pesquisa a empresa, encontra um site velho, lento ou nenhum site, desconfia e escolhe o concorrente que parece mais profissional",
+  "frase_mae": "O seu site é a primeira impressão de quem ainda não te conhece.",
+  "cta": {
+    "texto": "Fale com um especialista e veja como o seu site pode ficar",
+    "entrega": "formulário de contato do site (popup existente) e WhatsApp da AW3S",
+    "pronto": true
+  },
+  "mapa": [
+    {
+      "bloco": "hero",
+      "gancho": "espelho da dor",
+      "tela": "H1 'Criação de sites profissionais para empresas de todos os segmentos' + mockups de sites de segmentos diferentes no celular e no computador",
+      "frase": "Antes de ligar, o cliente pesquisa. O seu site é a primeira impressão de quem ainda não te conhece.",
+      "abre": "o-que-entregamos"
+    },
+    {
+      "bloco": "problema",
+      "gancho": "aversão à perda",
+      "tela": "3 cartões: sem site (parece que não existe) · site velho e lento (parece descuidado) · site bonito que não gera contato",
+      "frase": "Site que não passa confiança espanta cliente, mesmo quando o seu serviço é o melhor da região."
+    },
+    {
+      "bloco": "o que entregamos",
+      "gancho": "demonstração",
+      "tela": "design exclusivo (sem modelo pronto), rápido no celular, botão de WhatsApp e formulário, SEO desde o primeiro dia, dados estruturados para o Google",
+      "frase": "Um site feito para a sua empresa, pensado para virar contato.",
+      "fecha": "o-que-entregamos"
+    },
+    {
+      "bloco": "tipos de site e segmentos",
+      "gancho": "você",
+      "tela": "tipos: site institucional · landing page · página de vendas — segmentos: comércio e varejo, serviços, indústria, profissionais liberais, restaurantes e eventos, construção e reforma, saúde e estética",
+      "frase": "Do comércio do bairro à indústria: cada site é desenhado do zero para o seu segmento e o seu cliente."
+    },
+    {
+      "bloco": "processo (4 etapas)",
+      "gancho": "esforço zero",
+      "tela": "Diagnóstico → Estratégia → Criação → Lançamento e acompanhamento (a metodologia que já está na home)",
+      "frase": "Você conta como a sua empresa funciona; a AW3S cuida do resto, de ponta a ponta."
+    },
+    {
+      "bloco": "site + Atende+",
+      "gancho": "contraste",
+      "tela": "o site traz o contato; o Atende+ responde no WhatsApp na hora, 24 h (link para /atendimento-whatsapp-ia/)",
+      "frase": "De nada adianta o site trazer o cliente se ninguém responde o WhatsApp."
+    },
+    {
+      "bloco": "perguntas frequentes",
+      "gancho": "curiosidade",
+      "tela": "quanto tempo leva? (depende do escopo, combinado no diagnóstico) · preciso escrever os textos? (não, a AW3S escreve com você) · funciona no celular? · aparece no Google? (preparado para SEO; posição não se garante) · quanto custa? (sob medida, apresentado na conversa)",
+      "frase": "As dúvidas de quem vai fazer, ou refazer, o site da empresa."
+    },
+    {
+      "bloco": "fechamento",
+      "gancho": "recompensa imediata",
+      "tela": "card com botão 'Fale com um especialista' + frase-mãe",
+      "frase": "Fale com um especialista e veja como o seu site pode ficar. O seu site é a primeira impressão de quem ainda não te conhece."
+    }
+  ]
+}
