@@ -16,11 +16,12 @@ export const nav = [
   { label: "Home", href: "/", section: "inicio" },
   { label: "Sobre", href: "/#sobre", section: "sobre" },
   { label: "Quem somos", href: "/quem-somos/", section: null },
+  { label: "Atende+", href: "/atendimento-whatsapp-ia/", section: null },
   { label: "Serviços", href: "/#servicos", section: "servicos" },
   { label: "Metodologia", href: "/#metodologia", section: "metodologia" },
 ] as const;
 
-export const footerServices = ["Criação de sites", "SEO e conteúdo", "Estratégia digital", "Automação de marketing"];
+export const footerServices = ["Atendimento no WhatsApp com IA (Atende+)", "Criação de sites", "SEO e conteúdo", "Estratégia digital", "Automação de marketing"];
 
 export const contactChannels = ["Email", "WhatsApp", "Telefone"] as const;
 

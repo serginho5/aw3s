@@ -1,0 +1,19 @@
+{
+  "peca": "Página aw3s.com.br/atendimento-whatsapp-ia/ (Atende+Empresas, produto da AW3S) — busca-alvo: atendimento no WhatsApp com inteligência artificial",
+  "formato": "anuncio",
+  "marca": "AW3S / Atende+",
+  "publico": "dono(a) de clínica e negócio de serviço com agenda (estética, odontologia, salão) que atende pelo WhatsApp",
+  "dor": "o cliente chama fora do horário ou enquanto a equipe atende, fica sem resposta (ou cai num robô de menu) e marca com o concorrente",
+  "frase_mae": "Quem responde primeiro fica com o cliente.",
+  "cta": { "texto": "Converse com a Sofia agora (a IA da AW3S) e veja na prática como ela atenderia os seus clientes", "entrega": "link do WhatsApp da AW3S (5511978370758) com mensagem pronta; secundário: Fale com um especialista (formulário do site)", "pronto": true },
+  "mapa": [
+    { "bloco": "hero (H1 + subtítulo + botões)", "gancho": "espelho da dor", "tela": "H1 'Atendimento no WhatsApp com inteligência artificial que conversa como gente' + celular com conversa às 23:47 sendo respondida na hora", "frase": "Seu cliente chama às 23h e fica sem resposta? O Atende+ responde na hora, tira dúvidas e marca na sua agenda, 24 horas, com o jeito da sua empresa.", "abre": "como-funciona" },
+    { "bloco": "problema", "gancho": "aversão à perda", "tela": "3 cenas lado a lado: fora do horário · equipe ocupada atendendo · robô 'digite 1'", "frase": "Quem responde primeiro fica com o cliente. Quem demora, ou manda um menu de opções, perde para o concorrente." },
+    { "bloco": "virada (comparativo)", "gancho": "contraste", "tela": "tabela robô de menu × Atende+: menu 'digite 1' vs conversa natural; só em horário comercial vs 24 h; não marca vs marca na Google Agenda; perde o histórico vs CRM", "frase": "Não é robô de 'digite 1': é uma IA que entende o que o cliente escreve e responde do jeito da sua empresa." },
+    { "bloco": "como funciona (4 passos)", "gancho": "demonstração", "tela": "1 cliente chama → 2 a IA entende e responde → 3 oferece horários livres reais da Google Agenda → 4 marca e envia convite e e-mail de confirmação; a equipe assume quando quiser, com resumo", "frase": "Do 'oi' ao horário marcado, sem ninguém da equipe precisar parar o que está fazendo.", "fecha": "como-funciona" },
+    { "bloco": "implantação", "gancho": "esforço zero", "tela": "selo 'A AW3S configura tudo' + 3 itens: aprendemos seus serviços e o jeito de falar, conectamos o WhatsApp e a agenda, acompanhamos os primeiros dias", "frase": "Você não precisa configurar nada: a equipe da AW3S faz a implantação com você." },
+    { "bloco": "recursos + para quem", "gancho": "humanização", "tela": "CRM kanban, caixa de entrada com vários atendentes, assumir a conversa quando quiser, relatórios · cartões: clínicas de estética, odontológicas, salões e outros negócios com agenda", "frase": "A IA cuida do primeiro atendimento; a sua equipe fica com o que só gente faz." },
+    { "bloco": "perguntas frequentes (FAQ + dados estruturados)", "gancho": "curiosidade", "tela": "a IA finge ser humana? (não: se perguntarem, ela diz que é a assistente virtual da empresa) · e se ela não souber? (passa para a equipe com resumo) · funciona no número que já uso? · integra com a Google Agenda? (sim, no plano Pro) · quanto custa? (depende do tamanho; apresentado na conversa com o especialista)", "frase": "As dúvidas que todo dono de clínica pergunta antes de colocar IA no WhatsApp." },
+    { "bloco": "fechamento", "gancho": "recompensa imediata", "tela": "card verde com o botão do WhatsApp + frase-mãe", "frase": "Converse com a Sofia agora e veja como ela atenderia os seus clientes. Quem responde primeiro fica com o cliente." }
+  ]
+}
