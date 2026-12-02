@@ -22,6 +22,7 @@ export const nav = [
 ] as const;
 
 export const footerServices = [
+  { label: "Agência de marketing digital", href: "/agencia-de-marketing-digital/" },
   { label: "Atendimento no WhatsApp com IA (Atende+)", href: "/atendimento-whatsapp-ia/" },
   { label: "Atende+ para clínicas de estética", href: "/atendimento-whatsapp-ia/clinicas-de-estetica/" },
   { label: "Atende+ para clínicas odontológicas", href: "/atendimento-whatsapp-ia/clinicas-odontologicas/" },

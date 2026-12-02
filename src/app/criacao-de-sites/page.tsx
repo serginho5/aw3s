@@ -27,7 +27,7 @@ const PORTFOLIO = [
 export default function CriacaoDeSitesPage() {
   return (
     <>
-      <JsonLdPagina caminho="/criacao-de-sites/" nome="Criação de sites profissionais" tipo="Criação de sites" descricao={c.seo.description} faq={c.faq.itens} />
+      <JsonLdPagina caminho="/criacao-de-sites/" nome="Agência de criação de sites profissionais" tipo="Criação de sites" descricao={c.seo.description} faq={c.faq.itens} />
 
       <Topo
         kicker={c.hero.kicker}

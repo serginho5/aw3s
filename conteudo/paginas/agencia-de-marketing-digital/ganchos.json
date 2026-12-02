@@ -1,0 +1,61 @@
+{
+  "peca": "Página aw3s.com.br/agencia-de-marketing-digital/ — buscas-alvo: agência de marketing digital, agência de marketing na região / perto de mim, agência digital em Jundiaí, Francisco Morato, Grande SP",
+  "formato": "anuncio",
+  "marca": "AW3S",
+  "publico": "dono(a) de empresa local da Grande São Paulo e da região de Jundiaí que procura uma agência de marketing por perto, para alguém cuidar do site, do Google e do atendimento",
+  "dor": "já contratou ou pensou em contratar agência e ficou com posts bonitos sem cliente novo; não sabe se a agência entende a região nem quem responde quando o cliente chama",
+  "frase_mae": "Marketing que não vira cliente é só enfeite.",
+  "cta": {
+    "texto": "Fale com um especialista e receba um diagnóstico de como a sua empresa aparece hoje",
+    "entrega": "formulário de contato do site e WhatsApp da AW3S",
+    "pronto": true
+  },
+  "mapa": [
+    {
+      "bloco": "hero",
+      "gancho": "espelho da dor",
+      "tela": "H1 'Agência de marketing digital para empresas da Grande São Paulo e da região de Jundiaí' + visual: o caminho do cliente (pesquisa no Google → site → WhatsApp respondido → agenda)",
+      "frase": "O cliente pesquisa, compara e chama no WhatsApp. A AW3S cuida de cada passo desse caminho, do Google até a resposta.",
+      "abre": "caminho-do-cliente"
+    },
+    {
+      "bloco": "problema",
+      "gancho": "contraste",
+      "tela": "3 cartões: post bonito sem cliente novo · site que ninguém encontra · contato que chega e ninguém responde",
+      "frase": "Marketing que não vira cliente é só enfeite. O que importa é o cliente encontrar, confiar e chamar."
+    },
+    {
+      "bloco": "o que fazemos",
+      "gancho": "demonstração",
+      "tela": "5 frentes, cada uma linkando a sua página quando existe: criação de sites · SEO e Perfil da Empresa no Google · redes sociais e conteúdo · atendimento no WhatsApp com IA (Atende+) · aplicativos sob medida",
+      "frase": "Uma agência só para o caminho inteiro: ser encontrado, passar confiança e responder na hora.",
+      "fecha": "caminho-do-cliente"
+    },
+    {
+      "bloco": "onde atendemos",
+      "gancho": "humanização",
+      "tela": "cidades atendidas em etiquetas (Francisco Morato, Franco da Rocha, Caieiras, Cajamar, Jundiaí, Campo Limpo Paulista, Várzea Paulista, Mairiporã, Atibaia, Jarinu, Itupeva, Louveira, Cabreúva, São Paulo, Osasco, Barueri, Santana de Parnaíba, Pirapora do Bom Jesus, Guarulhos) + 'atendimento por videochamada e WhatsApp para todo o Brasil'",
+      "frase": "Somos da região: atendemos online e presencialmente nas cidades daqui, e por videochamada em todo o Brasil.",
+      "verdadeiro": true
+    },
+    {
+      "bloco": "como trabalhamos",
+      "gancho": "esforço zero",
+      "tela": "4 passos numerados: diagnóstico → plano → execução → acompanhamento",
+      "frase": "Você conta como a sua empresa funciona. A AW3S cuida do resto, com prévia para aprovar antes de publicar."
+    },
+    {
+      "bloco": "perguntas frequentes",
+      "gancho": "curiosidade",
+      "tela": "atendem a minha cidade? · precisa ir até vocês? · fazem redes sociais? (sim, conteúdo e redes ligados ao site e ao atendimento) · quanto custa? (sob medida, após o diagnóstico) · em quanto tempo vejo resultado? (sem promessa de prazo ou posição)",
+      "frase": "O que perguntam antes de contratar uma agência."
+    },
+    {
+      "bloco": "fechamento",
+      "gancho": "recompensa imediata",
+      "tela": "botões 'Fale com um especialista' e WhatsApp + frase-mãe",
+      "frase": "Peça um diagnóstico e veja onde a sua empresa está perdendo cliente hoje. Marketing que não vira cliente é só enfeite."
+    }
+  ],
+  "aprovado": "2026-12-02"
+}

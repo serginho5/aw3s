@@ -12,7 +12,7 @@ export type Pergunta = { p: string; r: string };
 export type Item = { titulo: string; texto: string };
 
 /** JSON-LD da página: o serviço (ligado à organização do layout) e as perguntas frequentes. */
-export function JsonLdPagina({ caminho, nome, tipo, descricao, faq }: { caminho: string; nome: string; tipo: string; descricao: string; faq: Pergunta[] }) {
+export function JsonLdPagina({ caminho, nome, tipo, descricao, faq, cidades }: { caminho: string; nome: string; tipo: string; descricao: string; faq: Pergunta[]; cidades?: string[] }) {
   const dados = {
     "@context": "https://schema.org",
     "@graph": [
@@ -23,7 +23,9 @@ export function JsonLdPagina({ caminho, nome, tipo, descricao, faq }: { caminho:
         serviceType: tipo,
         description: descricao,
         provider: { "@id": `${SITE_URL}/#organizacao` },
-        areaServed: { "@type": "Country", name: "Brasil" },
+        areaServed: cidades?.length
+          ? [...cidades.map((c) => ({ "@type": "City", name: `${c}, SP` })), { "@type": "Country", name: "Brasil" }]
+          : { "@type": "Country", name: "Brasil" },
         url: `${SITE_URL}${caminho}`,
       },
       {

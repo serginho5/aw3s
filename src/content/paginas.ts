@@ -7,13 +7,13 @@ const whats = (texto: string) => `https://wa.me/${site.whatsapp}?text=${encodeUR
 
 export const criacaoDeSites = {
   seo: {
-    title: "Criação de sites profissionais para empresas",
+    title: "Agência de criação de sites profissionais para empresas",
     description:
-      "Criação de sites profissionais para empresas de todos os segmentos: site institucional, landing page, página de vendas e loja virtual. Design exclusivo, rápido no celular e preparado para o Google. A AW3S cuida de tudo.",
+      "Agência de criação de sites profissionais para empresas de todos os segmentos: site institucional, landing page, página de vendas e loja virtual. Design exclusivo, rápido no celular e preparado para o Google. A AW3S cuida de tudo.",
   },
   hero: {
     kicker: "Criação de sites",
-    titulo: "Criação de sites profissionais para empresas de todos os segmentos",
+    titulo: "Agência de criação de sites profissionais para empresas de todos os segmentos",
     texto: "Antes de ligar, o cliente pesquisa. O seu site é a primeira impressão de quem ainda não te conhece, e ela decide se você é a escolha.",
     cta: "Fale com um especialista",
     whats: whats("Olá! Vim pelo site da AW3S e quero saber mais sobre a criação de um site para a minha empresa."),
@@ -364,5 +364,90 @@ export const aplicativos = {
   final: {
     titulo: "Se a sua empresa ainda roda no caderno e no WhatsApp, ela cabe num aplicativo",
     texto: "Conte a sua ideia para um especialista e veja como o seu aplicativo pode ficar.",
+  },
+};
+
+// Página regional: buscas "agência de marketing digital" e "agência na região". Mapa aprovado em 02/12/2026:
+// conteudo/paginas/agencia-de-marketing-digital/ganchos.json. Cidades = área de cobertura do Perfil da Empresa no Google
+// (endereço escondido, base em Francisco Morato). Não citar o endereço da base.
+export const cidadesAtendidas = [
+  "Francisco Morato", "Franco da Rocha", "Caieiras", "Cajamar", "Mairiporã",
+  "Jundiaí", "Campo Limpo Paulista", "Várzea Paulista", "Itupeva", "Louveira", "Cabreúva", "Jarinu", "Atibaia",
+  "São Paulo", "Guarulhos", "Osasco", "Barueri", "Santana de Parnaíba", "Pirapora do Bom Jesus",
+];
+
+export const agenciaMarketing = {
+  seo: {
+    title: "Agência de marketing digital na Grande SP e região de Jundiaí",
+    description:
+      "Agência de marketing digital para empresas da Grande São Paulo e da região de Jundiaí: criação de sites, SEO e Google, redes sociais, atendimento no WhatsApp com IA e aplicativos. Atendimento online e presencial. Fale com um especialista.",
+  },
+  hero: {
+    kicker: "Agência de marketing digital",
+    titulo: "Agência de marketing digital para empresas da Grande São Paulo e da região de Jundiaí",
+    texto: "O cliente pesquisa, compara e chama no WhatsApp. A AW3S cuida de cada passo desse caminho, do Google até a resposta.",
+    cta: "Fale com um especialista",
+    whats: whats("Olá! Vim pelo site da AW3S e quero conversar sobre o marketing digital da minha empresa."),
+    whatsTexto: "Chamar no WhatsApp",
+    caminho: [
+      { titulo: "Pesquisa no Google", texto: "agência de marketing perto de mim" },
+      { titulo: "Encontra o seu site", texto: "rápido, claro e confiável" },
+      { titulo: "Chama no WhatsApp", texto: "e é respondido na hora" },
+      { titulo: "Vira cliente", texto: "horário marcado na agenda" },
+    ],
+  },
+  problema: {
+    kicker: "O problema",
+    titulo: "Marketing que não vira cliente é só enfeite",
+    texto: "O que importa é o cliente encontrar a sua empresa, confiar e chamar. Onde o caminho costuma quebrar:",
+    itens: [
+      { titulo: "Post bonito, nenhum cliente novo", texto: "A página fica bonita, mas ninguém pergunta preço nem pede orçamento." },
+      { titulo: "Site que ninguém encontra", texto: "O cliente pesquisa o que você vende e quem aparece é o concorrente." },
+      { titulo: "Contato sem resposta", texto: "A mensagem chega fora de hora, demora para ser respondida e o cliente fecha com outro." },
+    ],
+  },
+  frentes: {
+    kicker: "O que fazemos",
+    titulo: "Uma agência só para o caminho inteiro",
+    texto: "Ser encontrado, passar confiança e responder na hora. Cada frente conversa com as outras.",
+    itens: [
+      { titulo: "Criação de sites", texto: "Site institucional, landing page e loja virtual, com design exclusivo e feito para virar contato.", href: "/criacao-de-sites/" },
+      { titulo: "SEO e Google", texto: "Site técnico, conteúdo e Perfil da Empresa no Google para aparecer nas buscas da região.", href: "/seo/" },
+      { titulo: "Redes sociais e conteúdo", texto: "Posts, Reels e campanhas no Instagram e no Facebook, pensados para levar ao contato.", href: null },
+      { titulo: "Atendimento no WhatsApp com IA", texto: "Com o Atende+, a IA responde o cliente na hora, 24 horas, e marca na sua agenda.", href: "/atendimento-whatsapp-ia/" },
+      { titulo: "Aplicativos sob medida", texto: "Aplicativos para celular e sistemas web quando o negócio pede mais que um site.", href: "/desenvolvimento-de-aplicativos/" },
+    ],
+  },
+  regiao: {
+    kicker: "Onde atendemos",
+    titulo: "Somos da região e atendemos de perto",
+    texto: "Atendimento online e presencial nas cidades da Grande São Paulo e da região de Jundiaí. Para o restante do Brasil, por videochamada e WhatsApp.",
+    nota: "Não encontrou a sua cidade? Atendemos online em todo o Brasil.",
+  },
+  processo: {
+    kicker: "Como trabalhamos",
+    titulo: "Você conta como a sua empresa funciona. A AW3S cuida do resto",
+    texto: "Com prévia para você aprovar antes de qualquer coisa ir ao ar.",
+    itens: [
+      { titulo: "Diagnóstico", texto: "Vemos como a sua empresa aparece hoje: Google, site, redes e atendimento." },
+      { titulo: "Plano", texto: "Definimos o que fazer primeiro, onde está a maior perda de clientes." },
+      { titulo: "Execução", texto: "Site, conteúdo, Google e atendimento feitos pela equipe da AW3S." },
+      { titulo: "Acompanhamento", texto: "Medimos, ajustamos e mostramos o que foi feito e o que mudou." },
+    ],
+  },
+  faq: {
+    kicker: "Perguntas frequentes",
+    titulo: "O que perguntam antes de contratar uma agência",
+    itens: [
+      { p: "Vocês atendem a minha cidade?", r: "Atendemos online e presencialmente na Grande São Paulo e na região de Jundiaí, de Francisco Morato a Atibaia, de Osasco a Guarulhos. Para outras cidades, o atendimento é por videochamada e WhatsApp, em todo o Brasil." },
+      { p: "Preciso ir até a agência?", r: "Não. As reuniões podem ser online ou presenciais, como for melhor para você." },
+      { p: "Vocês fazem redes sociais?", r: "Sim. Cuidamos de conteúdo e redes sociais, como posts, Reels e campanhas, ligados ao site e ao atendimento, para que o interesse vire contato." },
+      { p: "Quanto custa?", r: "Cada empresa precisa de uma combinação diferente. O valor é apresentado depois do diagnóstico, na conversa com um especialista." },
+      { p: "Em quanto tempo vejo resultado?", r: "Depende da frente. Um site novo ou o atendimento com IA mudam o dia a dia logo; Google e redes sociais são trabalho de meses. No diagnóstico mostramos o que dá para esperar no seu caso, sem promessa vazia." },
+    ],
+  },
+  final: {
+    titulo: "Marketing que não vira cliente é só enfeite",
+    texto: "Peça um diagnóstico e veja onde a sua empresa está perdendo cliente hoje.",
   },
 };
